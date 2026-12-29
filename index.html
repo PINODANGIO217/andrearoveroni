@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrea Roveroni — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=23">
+</head>
+<body data-page="index">
+  <header class="top" id="top"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__comp">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="sh sh--red" data-par="0.12"></span>
+        <span class="sh sh--yellow" data-par="-0.08"></span>
+      </div>
+      <h1 class="hero__title mega" aria-label="Design that moves money">
+        <span class="l" aria-hidden="true"><span class="w">Design</span><span class="cap hero__cap"><span data-site="role"></span><br>Brand · Motion · Digital</span></span>
+        <span class="l" aria-hidden="true"><span class="cap hero__cap"><b>(Portfolio)</b><br>Selected works<br>2022—2026</span><span class="w">That</span></span>
+        <span class="l" aria-hidden="true"><span class="w">Moves</span></span>
+        <span class="l" aria-hidden="true"><span class="cap hero__cap"><span data-site="location"></span><br><span data-clock></span></span><span class="w">Money<i class="dot"></i></span></span>
+      </h1>
+      </div>
+      <a class="hero__scroll cap" href="#works"><span data-ic="down"></span> Scroll to index</a>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="shead">
+        <span class="cap">(01)</span>
+        <span class="cap">Info</span>
+        <span class="cap shead__r">About me</span>
+      </div>
+      <div class="about__body grid">
+        <p class="about__lede rv" data-site="intro"></p>
+        <div class="about__cols rv">
+          <div><p class="cap muted">Services</p><ul class="cap list" id="services"></ul></div>
+          <div><p class="cap muted">Clients</p><ul class="cap list" id="clients"></ul></div>
+          <div><p class="cap muted">Contact</p><ul class="cap list" id="contactList"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="works" id="works">
+      <div class="shead">
+        <span class="cap">(02)</span>
+        <span class="cap">Selected works</span>
+        <span class="cap shead__r">Index — <span id="count"></span></span>
+      </div>
+      <ol class="works__list" id="worksList"></ol>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact"></footer>
+
+  <div class="peek" id="peek" aria-hidden="true"></div>
+
+  <script src="assets/js/data.js?v=23"></script>
+  <script src="assets/js/main.js?v=23"></script>
+</body>
+</html>
