@@ -156,12 +156,12 @@ window.PROJECTS = [
     lines: ["Wield", "Money"],
     year: "2026",
     client: "Wield Money",
-    role: "Brand, Motion, Social",
-    deliverables: "Brand toolkit, motion library, social content",
+    role: "Social Design, Video, Communication",
+    deliverables: "Social graphics, videos, communication, newsletters",
     accent: "sky",
     summary:
-      "Wield Money is an all-in-one app to send, spend, trade and grow crypto internationally. It brings the yields of DeFi, the convenience of an upcoming debit card and a security-first approach into one simple experience, without the complexity.",
-    tags: ["Fintech", "Brand", "Motion Design", "Social Content", "Art Direction"],
+      "Wield Money is an app that brings crypto and fintech together. It helps people get the most out of their assets from one place, and spend them anywhere with VISA.",
+    tags: ["Fintech", "Social Content", "Video Making", "Communication", "Newsletter"],
     cover: { type: "placeholder", glyph: "W", tone: "sky", ratio: "4/5" },
     chapters: [
       {
