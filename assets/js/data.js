@@ -23,11 +23,7 @@ window.SITE = {
   location: "Milano, IT",
   timezone: "Europe/Rome",
   email: "a.roveroni@hotmail.com",
-  socials: [
-    { label: "Instagram", url: "#" },
-    { label: "LinkedIn", url: "#" },
-    { label: "Behance", url: "#" }
-  ],
+  socials: [],
   intro:
     "Product Designer by background, Graphic Designer by choice. I work across branding, AI motion, communication and merch design for projects in the Web3 space. Working on three very different products taught me to listen first, adapting the way each one speaks and creating content that stays true to its own identity.",
   services: ["Branding", "AI Motion", "Communication", "Merch Design", "Product Design"],
