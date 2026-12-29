@@ -137,11 +137,13 @@ window.PROJECTS = [
         key: "Video",
         title: ["Video"],
         text:
-          "A 4,000-year story in under 90 seconds: from lending agreements carved into clay tablets to smart contracts. A black-and-white explainer that introduces Onlend, with an AI-generated voiceover.",
-        tags: ["AI Motion", "Storytelling", "Voiceover"],
+          "A 4,000-year story in under 90 seconds: from lending agreements carved into clay tablets to smart contracts. A black-and-white explainer that introduces Onlend, with an AI-generated voiceover. Then a product demo that walks through the platform step by step, from the first setup to a finished lending app.",
+        tags: ["AI Motion", "Storytelling", "Product Demo", "Voiceover"],
         media: [
           { type: "video", src: "assets/media/onlend/onlend-video.mp4", poster: "assets/media/onlend/onlend-poster.jpg", ratio: "16/9", span: "full", controls: true,
-            caption: "Onlend, brand explainer, 1:24 (sound on)", tools: ["premiere", "elevenlabs", "claude"] }
+            caption: "Onlend, brand explainer, 1:24 (sound on)", tools: ["premiere", "elevenlabs", "claude"] },
+          { type: "video", src: "assets/media/onlend/onlend-demo.mp4", poster: "assets/media/onlend/onlend-demo-poster.jpg", ratio: "16/9", span: "full", controls: true,
+            caption: "Onlend, product demo, 2:03 (sound on)", tools: ["figma", "claude", "elevenlabs"] }
         ]
       }
     ]

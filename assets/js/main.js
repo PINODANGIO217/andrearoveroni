@@ -89,6 +89,7 @@
     aftereffects: ["After Effects", `<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#00005B"/><text x="12" y="16.3" text-anchor="middle" font-family="Inter Tight, Arial, sans-serif" font-weight="700" font-size="11" fill="#D291FF">Ae</text></svg>`],
     photoshop: ["Photoshop", `<img src="assets/media/tools/photoshop.png" alt="">`],
     illustrator: ["Illustrator", `<img src="assets/media/tools/illustrator.png" alt="">`],
+    figma: ["Figma", `<img src="assets/media/tools/figma.png" alt="">`],
     nanobanana: ["Nano Banana", `<img src="assets/media/tools/nanobanana.svg" alt="">`],
     elevenlabs: ["ElevenLabs", `<img src="assets/media/tools/elevenlabs.png" alt="">`],
     claude: ["Claude", `<img src="assets/media/tools/claude.png" alt="">`],
@@ -388,6 +389,10 @@
       if (e.key === "ArrowLeft") swap(at - 1, -1);
       if (e.key === "ArrowRight") swap(at + 1, 1);
     });
+
+    // only one video with sound at a time
+    const vids = $$("video[controls]");
+    vids.forEach((v) => v.addEventListener("play", () => { if (!v.muted) vids.forEach((o) => { if (o !== v && !o.muted) o.pause(); }); }));
 
     reveal();
   }
