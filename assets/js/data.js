@@ -142,7 +142,7 @@ window.PROJECTS = [
         media: [
           { type: "video", src: "assets/media/onlend/onlend-video.mp4", poster: "assets/media/onlend/onlend-poster.jpg", ratio: "16/9", span: "full", controls: true,
             caption: "Onlend, brand explainer, 1:24 (sound on)", tools: ["premiere", "elevenlabs", "claude"] },
-          { type: "video", src: "assets/media/onlend/onlend-demo.mp4", poster: "assets/media/onlend/onlend-demo-poster.jpg", ratio: "16/9", span: "full", controls: true,
+          { type: "video", src: "assets/media/onlend/onlend-demo.mp4", poster: "assets/media/onlend/onlend-demo-cover.jpg", ratio: "16/9", span: "full", controls: true,
             caption: "Onlend, product demo, 2:03 (sound on)", tools: ["figma", "claude", "elevenlabs"] }
         ]
       }
